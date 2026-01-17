@@ -1,16 +1,73 @@
-# first_app
+# Learnify – E-Learning Mobile App (Flutter)
 
-A new Flutter project.
+Learnify is a simple e-learning mobile application built using Flutter.
+It was developed step by step as a learning project and portfolio app.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## App Preview
 
-A few resources to get you started if this is your first Flutter project:
+👉 App screenshots will be added here
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![App Screenshot](screenshots/app_preview.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Features
+
+- Login & Signup screens (UI only)
+- Courses list
+- Course details
+- Lessons screen
+- Clean and simple UI
+- Responsive layout basics
+
+---
+
+## Project Structure
+
+lib/
+├── models/
+├── screens/
+├── widgets/
+└── main.dart
+
+yaml
+Copy code
+
+---
+
+## How to Run
+
+1. Clone the project:
+git clone https://github.com/your-username/Learnify-Flutter.git
+
+markdown
+Copy code
+
+2. Install packages:
+flutter pub get
+
+markdown
+Copy code
+
+3. Run the app:
+flutter run
+
+yaml
+Copy code
+
+---
+
+## Build APK
+
+flutter build apk --release
+
+yaml
+Copy code
+
+---
+
+## Author
+
+Created as a Flutter learning project.
